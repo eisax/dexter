@@ -1,7 +1,4 @@
 # Environment variables
-.env
-.env.local
-.env.*
 
 # Python
 __pycache__/
@@ -38,7 +35,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -54,3 +50,4 @@ yarn-error.log*
 # Dexter context files (offloaded tool outputs)
 .dexter/context/
 .dexter/settings.json
+config.bat
