@@ -1,6 +1,6 @@
 {
   "name": "dexter-ts",
-  "version": "2026.6.9",
+  "version": "1.0.0",
   "description": "Dexter - AI agent for deep financial research.",
   "type": "module",
   "main": "src/index.tsx",
@@ -8,8 +8,8 @@
     "dexter-ts": "./src/index.tsx"
   },
   "scripts": {
-    "start": "bun run src/index.tsx",
-    "dev": "bun --watch run src/index.tsx",
+    "start": "node init && bun run src/index.tsx",
+    "dev": "node init && bun --watch run src/index.tsx",
     "gateway": "tsx src/gateway/index.ts run",
     "gateway:login": "tsx src/gateway/index.ts login",
     "typecheck": "tsc --noEmit",
